@@ -1,5 +1,13 @@
 CHUNK_WIDTH = 16
 CHUNK_HEIGHT = 16
+<<<<<<< HEAD
 BLOCK_SIZE = 16
 SPEED = 1
 SCREEN = None
+=======
+BLOCK_SIZE = 64
+SPEED = 0.05
+SCREEN = None
+DEFAULT_SCREEN_WIDTH = 800
+DEFAULT_SCREEN_HEIGHT = 600
+>>>>>>> 96af682 (last upate before the storm)
